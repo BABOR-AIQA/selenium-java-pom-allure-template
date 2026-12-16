@@ -1,0 +1,14 @@
+# Maven
+/target/
+!/.mvn/wrapper/maven-wrapper.jar
+
+# IntelliJ
+.idea/
+*.iml
+out/
+
+# Logs & reports
+reports/
+logs/
+*.log
+.DS_Store

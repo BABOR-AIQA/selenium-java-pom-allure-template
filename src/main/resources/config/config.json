@@ -1,0 +1,8 @@
+{
+  "baseUrl": "https://the-internet.herokuapp.com",
+  "browser": "chrome",
+  "pageLoadTimeoutSec": 30,
+  "implicitWaitSec": 0,
+  "explicitWaitSec": 15,
+  "headless": true
+}
