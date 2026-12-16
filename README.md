@@ -25,3 +25,7 @@ Ready-to-import Maven project for IntelliJ IDEA.
 - Test data: `src/main/resources/testdata/user.json`
 - TestNG suite: `src/test/resources/testng.xml`
 - Allure Results: `reports/allure-results`
+
+## Author
+
+[BABOR-AIQA](https://github.com/BABOR-AIQA)
